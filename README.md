@@ -1,4 +1,25 @@
 # projetos_aptos_LIE
+
+Este projeto foi desenvolvido graças a Imersão Dev_ Alura & Google
+
+Este projeto está sob a licença MIT. Veja o arquivo [![LICENSE](https://img.shields.io/badge/LICENSE-000000?style=plastic&link=https://github.com/marioluciofjr/projetos_aptos_LIE/blob/main/LICENSE)](https://github.com/marioluciofjr/projetos_aptos_LIE/blob/main/LICENSE) para mais detalhes. <a href="https://www.linkedin.com/in/marioluciofjr" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href = "mailto:marioluciofjr@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://prazocerto.me/contato" target="_blank"><img src="https://img.shields.io/badge/prazocerto.me/contato-230023?style=for-the-badge&logo=wordpress&logoColor=white"></a>
+
+## Table of contents
+
+- [Sumário](#sumário)
+- [Introdução](#introdução)
+- [Como surgiu a ideia deste projeto?](#como-surgiu-a-ideia-deste-projeto)
+- [Por que doar para o esporte brasileiro?](#por-que-doar-para-o-esporte-brasileiro)
+- [Como utilizar o site](#como-utilizar-o-site)
+- [Estrutura do projeto](#estrutura-do-projeto)
+- [Links Úteis](#links-úteis)
+- [Contribuições](#contribuições)
+- [Etapas para contribuir](#etapas-para-contribuir)
+- [Licença](#licença)
+- [Contato](#contato)
+
+---
+
 Este projeto foi desenvolvido graças a Imersão Dev_ Alura & Google
 
 ## Sumário
@@ -21,9 +42,9 @@ Com poucos cliques, você terá acesso a informações que não estão disponív
 
 ## Como surgiu a ideia deste projeto?
 
-Muito antes da Imersão Dev_ Alura & Google, eu já estava pesquisando sobre como incentivar o esporte brasileiro. As Olimpíadas de Paris foram bem emocionantes para mim, principalmente ao acompanhar as histórias de vida por trás das pessoas que estavam ali disputando medalhas. Sou entusiasta da ideia de que o esporte pode transformar vidas e que o Brasil tem grandes chances de melhorar a performance no ranking de medalhas se houver mais incentivo. 
+Muito antes da Imersão Dev_ Alura & Google, eu já estava pesquisando sobre como incentivar o esporte brasileiro. As Olimpíadas de Paris foram bem emocionantes para mim, principalmente ao acompanhar as histórias de vida por trás das pessoas que estavam ali disputando medalhas. Sou entusiasta da ideia de que o esporte pode transformar vidas e que o Brasil tem grandes chances de melhorar a performance no ranking de medalhas se houver mais incentivo.
 
-Nas primeiras pesquisas que fiz, quis entender o funcionamento da [Lei de Incentivo ao Esporte](https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11438compilado.htm). Entrei no site do Ministério do Esporte e identifiquei a aba de "Projetos aptos à captação". Ao baixar a planilha em Excel e visualizar os dados, percebi a falta de informações sobre agência e conta para doar de fato e dados de contato (telefone e e-mail) dos projetos. É uma planilha com erros de preenchimento e sem muitos detalhes de como as pessoas podem se envolver com os projetos em si. 
+Nas primeiras pesquisas que fiz, quis entender o funcionamento da [Lei de Incentivo ao Esporte](https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11438compilado.htm). Entrei no site do Ministério do Esporte e identifiquei a aba de "Projetos aptos à captação". Ao baixar a planilha em Excel e visualizar os dados, percebi a falta de informações sobre agência e conta para doar de fato e dados de contato (telefone e e-mail) dos projetos. É uma planilha com erros de preenchimento e sem muitos detalhes de como as pessoas podem se envolver com os projetos em si.
 
 Desbravando a internet em busca de respostas para esse problema, identifiquei que os projetos aprovados pela Lei de Incentivo ao Esporte são apresentados no Diário Oficial da União, que é um veículo de comunicação do governo federal que publica assuntos de interesse público e governamental. Lá identifiquei as agências e contas de cada projeto que eu pesquisava pelo código de processo.
 
@@ -71,7 +92,7 @@ Além do abatimento na declaração de imposto, há vários outros fatores que p
 5. **Design responsivo e recursos Visuais**: A página utiliza fontes personalizadas do Google Fonts e ícones visuais para enriquecer a interface e garantir que o design seja responsivo e atraente.
 
 <div>
-  <br><br><img align="center" height="60" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" /> 
+  <br><br><img align="center" height="60" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" />
   styles.css<br><br>
 </div>
 
@@ -127,13 +148,17 @@ Contribuições são bem-vindas! Se você tem sugestões para melhorar este proj
 7. Abra um Pull Request para análise.
 
 ## Licença
-Este projeto está sob a licença MIT. Veja o arquivo [![LICENSE](https://img.shields.io/badge/LICENSE-000000?style=plastic&link=https://github.com/marioluciofjr/projetos_aptos_LIE/blob/main/LICENSE)](https://github.com/marioluciofjr/projetos_aptos_LIE/blob/main/LICENSE) para mais detalhes.
 
 ## Contato
 Mário Lúcio - Prazo Certo®
-<div>  	
-  <a href="https://www.linkedin.com/in/marioluciofjr" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a> 
-  <a href = "mailto:marioluciofjr@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://prazocerto.me/contato" target="_blank"><img src="https://img.shields.io/badge/prazocerto.me/contato-230023?style=for-the-badge&logo=wordpress&logoColor=white"></a>
-  
+<div>
+
 </div>
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
